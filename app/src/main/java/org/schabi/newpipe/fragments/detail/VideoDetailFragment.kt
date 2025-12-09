@@ -1723,7 +1723,7 @@ class VideoDetailFragment :
             showSystemUi()
         }
 
-        binding.relatedItemsLayout?.isVisible = !fullscreen
+        binding.relatedItemsLayout?.isVisible = !fullscreen && showRelatedItems
         scrollToTop()
 
         tryAddVideoPlayerView()
